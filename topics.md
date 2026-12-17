@@ -41,6 +41,7 @@
 - [https](#https)
 - [information-gathering](#information-gathering)
 - [ios](#ios)
+- [java](#java)
 - [javafx](#javafx)
 - [javascript](#javascript)
 - [json](#json)
@@ -303,6 +304,10 @@
 
 - [FiloSottile/mkcert](https://github.com/FiloSottile/mkcert) - A simple zero-config tool to make locally trusted development certificates with any names you'd like.
 
+## java 
+
+- [squeeglii/SimpleVoiceChat-Radio](https://github.com/squeeglii/SimpleVoiceChat-Radio) - A server-side mod for Minecraft (1.20.1+) adding a radio block capable of streaming mp3 radio streams with integration for Simple Voice Chat, built for Fabric & NeoForge
+
 ## javafx 
 
 - [Querz/mcaselector](https://github.com/Querz/mcaselector) - A tool to select chunks from Minecraft worlds for deletion or export.
@@ -357,6 +362,7 @@
 
 ## minecraft 
 
+- [squeeglii/SimpleVoiceChat-Radio](https://github.com/squeeglii/SimpleVoiceChat-Radio) - A server-side mod for Minecraft (1.20.1+) adding a radio block capable of streaming mp3 radio streams with integration for Simple Voice Chat, built for Fabric & NeoForge
 - [Querz/mcaselector](https://github.com/Querz/mcaselector) - A tool to select chunks from Minecraft worlds for deletion or export.
 - [MeteorDevelopment/meteor-client](https://github.com/MeteorDevelopment/meteor-client) - Based Minecraft utility mod.
 - [Tnze/go-mc](https://github.com/Tnze/go-mc) - Collection of Go libraries for Minecraft
@@ -398,7 +404,6 @@
 ## others 
 
 - [nybikyt/SimpleVoiceRadio](https://github.com/nybikyt/SimpleVoiceRadio) - Plugin that adds a radio block that lets players communicate over distances
-- [squeeglii/SimpleVoiceChat-Radio](https://github.com/squeeglii/SimpleVoiceChat-Radio) - A server-side mod for Minecraft (1.20.1+) adding a radio block capable of streaming mp3 radio streams with integration for Simple Voice Chat, written for Fabric  & Quilt
 - [alexanderbh/bubbleapp](https://github.com/alexanderbh/bubbleapp) - An opinionated App Framework for BubbleTea
 - [rothgar/awesome-tuis](https://github.com/rothgar/awesome-tuis) - List of projects that provide terminal user interfaces
 - [EndingCredits/litematic-viewer](https://github.com/EndingCredits/litematic-viewer) - Viewer for Litematica schematics in-browser for when you cba to fire up Minecraft. Based on Deepslate renderer.
